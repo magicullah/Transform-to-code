@@ -12,8 +12,8 @@ This folder is complete. 7 files. No file is duplicate. No file is missing.
 2. transform-to-code-skill.md — Final Skill v6.2 (anatomy inference rule)
    For the agent. How to run it step by step, exact buttons, gates, pause-and-keep.
 
-3. ARCHIVE_salute_history.md — History / Audit
-   Salute to old versions. How we reached the final skill and final app. Nothing deleted.
+3. VERSION-HISTORY.md — History / Audit
+   Version history and audit trail.
 
 4. TEST_PACK.md — Test Pack
    6 tests: Clean, Medium, Messy, Frozen, No = Cleaning, Loop Limit. All must pass.

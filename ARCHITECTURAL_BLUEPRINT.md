@@ -140,7 +140,7 @@ If the best explanation is weak, do not guess. Go to Query and wait for the pers
 
 ## 9. History
 
-Old versions (Trace Art to Code, Retrace Transform v2 to v5, Transform to Code v6 to v6.2) are in ARCHIVE_salute_history.md. They are kept as history, not as active systems. The final application is Transform Code Final Chain, a separate application with its own deployment. No state was copied from the earlier application.
+Old versions (Trace Art to Code, Retrace Transform v2 to v5, Transform to Code v6 to v6.2) are in VERSION-HISTORY.md. They are kept as history, not as active systems. The final application is Transform Code Final Chain, a separate application with its own deployment. No state was copied from the earlier application.
 
 ## 10. Summary
 

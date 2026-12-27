@@ -281,7 +281,7 @@ Inference is not one thing. Split it:
 - **Permitted inference — anatomy.** When retracing, inferencing anatomy helps. A body cropped by the frame, hidden behind a card, or cut by another subject may be completed where the visible pose already implies it: legs continuing a dance pose, a hand finishing a raised arm, hair flowing past an edge, heels under bent knees. Retracing is completion; a torso ending mid-air is not a finished drawing.
 - **Flag at the gate.** Every anatomy completion must be named in plain words at Step 1.5 before Yes/No: what was completed, where the original stopped. The user approves the inference knowingly, or sends the fix "crop where the original ends."
 - **Continuity test.** Completed anatomy must continue the visible line, weight, and direction. If completion requires choosing between two equally plausible poses, that is fact inference — Query, do not guess.
-- **Example (poster test, Dec 27, 2026):** central dancer cropped at torso by a venue card; legs and heels completed from her raised-arm dance pose, flagged at gate, approved. Subject, earring, hair, and laugh were hers; only anatomy below the crop was inferred.
+- **Example (worked example):** central dancer cropped at torso by a venue card; legs and heels completed from her raised-arm dance pose, flagged at gate, approved. Subject, earring, hair, and laugh were hers; only anatomy below the crop was inferred.
 
 ### Forbidden list
 
